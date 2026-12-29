@@ -1,0 +1,14 @@
+*.zip
+*.env*
+*.pem
+*.key
+*.log
+node_modules/
+.next/
+portable/
+dist/
+out/
+reports/
+renders/
+test-results/
+playwright-report/
